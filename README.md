@@ -1,12 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:2563eb&height=140&section=header&text=Ahdab%20Osama&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Ahdab Osama" />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=640&lines=AI+and+Machine+Learning;Deep+learning+for+sensor+and+image+data;Backend+APIs+with+FastAPI+and+.NET" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=0969DA&center=true&vCenter=true&width=640&lines=AI+and+Machine+Learning;Deep+learning+for+sensor+and+image+data;Backend+APIs+with+FastAPI+and+.NET" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=0969DA&center=true&vCenter=true&width=640&lines=AI+and+Machine+Learning;Deep+learning+for+sensor+and+image+data;Backend+APIs+with+FastAPI+and+.NET" alt="AI and Machine Learning" />
-  </picture>
-</p>
+<img src="assets/banner.svg" width="854" alt="Ahdab Osama - AI and machine learning, backend APIs" />
 
 Computer science graduate from Ain Shams University, working on machine learning and the backends that serve it. I train and evaluate models in Python with PyTorch and TensorFlow, and build the APIs around them with FastAPI and ASP.NET Core, containerized with Docker.
 
