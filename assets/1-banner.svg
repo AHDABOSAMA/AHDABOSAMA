@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="140" viewBox="0 0 854 140" role="img" aria-label="Ahdab Osama - AI and machine learning, backend APIs">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="854" height="140" fill="url(#g)"/>
+  <path d="M0 118 C 140 96, 260 140, 420 122 C 580 104, 700 138, 854 112 L854 140 L0 140 Z" fill="#ffffff" opacity="0.10"/>
+  <path d="M0 130 C 160 112, 300 148, 470 132 C 640 116, 740 144, 854 126 L854 140 L0 140 Z" fill="#ffffff" opacity="0.14"/>
+  <text x="427" y="62" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">Ahdab Osama</text>
+  <text x="427" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" opacity="0.92">AI and machine learning · deep learning for sensor and image data · backend APIs with FastAPI and .NET</text>
+</svg>
