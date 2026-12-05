@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="854" alt="Ahdab Osama - AI and machine learning, backend APIs" />
+<img src="assets/banner.svg?v=2" width="854" alt="Ahdab Osama - AI and machine learning, backend APIs" />
 
 Computer science graduate from Ain Shams University, working on machine learning and the backends that serve it. I train and evaluate models in Python with PyTorch and TensorFlow, and build the APIs around them with FastAPI and ASP.NET Core, containerized with Docker.
 
